@@ -471,5 +471,43 @@ window.MC_CHARACTERS = [
       "characterId": 16,
       "snapshotAt": "2026-11-15T18:04:34+00:00"
     }
+  },
+  {
+    "callsign": "Breakdown",
+    "name": "Blake 'Breakdown' Taylor",
+    "firstName": "Blake",
+    "lastName": "Taylor",
+    "rank": "Captain",
+    "branch": "TCSF",
+    "occupation": "e",
+    "color": "#58d68a",
+    "stats": {
+      "melee": 0,
+      "martialArts": 7,
+      "dance": 0,
+      "athletic": 5
+    },
+    "weapon": "laser_rifle",
+    "inventory": [
+      {
+        "name": "Laser cell",
+        "qty": 2
+      },
+      {
+        "name": "Medkit",
+        "qty": 1
+      }
+    ],
+    "img": "assets/tokens/player/breakdown.png",
+    "quirks": [
+      "By the book",
+      "overthinking",
+      "too eager to make a name"
+    ],
+    "description": "Blake is your typical mid-ranking TCSF career officer. A running joke is which of Blake and Taylor is her first and which is her last name, a question she playfully refuses to answer.",
+    "source": {
+      "characterId": 129,
+      "snapshotAt": "2026-12-30T01:15:17+00:00"
+    }
   }
 ];
